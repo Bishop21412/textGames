@@ -291,6 +291,7 @@ func hasItemInRoom(itemName string) bool {
 }
 
 func main() {
+	//
 	initGame()
 	fmt.Println(handleCommand("осмотреться"))
 	fmt.Println(handleCommand("идти коридор"))
